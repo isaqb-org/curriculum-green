@@ -11,7 +11,7 @@ Die Teilnehmenden können unterschiedliche Arten der Kommunikation (synchron ver
 
 [[LZ-6-3]]
 ==== LZ 6-3: Datenbankmodelle und deren Eigenschaften in Bezug auf Energieeffizienz kennen
-Die Teilnehmenden kennen unterschiedliche Arten von Datenbankmodellen (relational, NoSQL, etc.) und unterschiedliche Datenbanksysteme und können die richtige Auswahl unter dem Aspekt der Energieeffizienz treffen. Sie sind in der Lage ein geeignetes Service-Modell (self-hosting versus cloud-based managed service) für ihre Datenhaltung auszuwählen.
+Die Teilnehmenden kennen unterschiedliche Arten von Datenbankmodellen (relational, dokumentenorientiert, graphenbasiert, etc.) und unterschiedliche Datenbanksysteme und können die richtige Auswahl unter dem Aspekt der Energieeffizienz treffen. Sie sind in der Lage ein geeignetes Service-Modell (self-hosting versus cloud-based managed service) für ihre Datenhaltung auszuwählen.
 
 [[LZ-6-4]]
 ==== LZ 6-4: Spezifische Green IT Pattern kennen und anwenden 
@@ -41,7 +41,7 @@ Participants are familiar with different types of communication (synchronous ver
 
 [[LG-6-3]]
 ==== LG 6-3: Knowing database models and their characteristics in relation to energy efficiency
-Participants are familiar with different types of database models (relational, NoSQL, etc.) and different database systems and can make the right choice in terms of energy efficiency. They are able to select a suitable service model (self-hosting versus cloud-based managed service) for their data storage.
+Participants are familiar with different types of database models (relational, document-oriented, graph-based, etc.) and different database systems and can make the right choice in terms of energy efficiency. They are able to select a suitable service model (self-hosting versus cloud-based managed service) for their data storage.
 
 [[LG-6-4]]
 ==== LG 6-4: Knowing and applying specific Green IT patterns 
